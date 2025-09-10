@@ -180,7 +180,6 @@ class _RegisterPageState extends State<RegisterPage> {
         )
         .then((response) {
           if (response.statusCode == 200) {
-            //ตรวจสอบว่า server ตอบกลับมาด้วยสถานะ HTTP 200
             CustomerRegisterPostRes customerRegisterPostRes =
                 customerRegisterPostResFromJson(response.body);
 
